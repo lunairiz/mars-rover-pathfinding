@@ -1,2 +1,2 @@
 # mars-rover-pathfinding
-2D simulator for an autonomous Mars rover used for pathfinding and dynamic obstacle replanning.
+A 2D simulation of autonomous rover navigation across procedurally generated Martian terrain, exploring the core planning problems that systems like NASA's AutoNav solve in production.
