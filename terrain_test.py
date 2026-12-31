@@ -17,6 +17,6 @@ terrain /= 2 #sets output values to (0,1), since we want to work with values <= 
 
 plt.imshow(terrain, cmap = 'terrain')
 plt.colorbar() #legend for color mapping
+plt.savefig('graphs/day2_terrain_test.png')
 plt.show()
 
-plt.savefig('graphs/day2_terrain_test.png')
